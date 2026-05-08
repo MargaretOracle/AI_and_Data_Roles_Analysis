@@ -96,7 +96,7 @@ The first cell handles Kaggle authentication. To run it successfully, you'll nee
 
 ### 3. Install Dependencies
 ```bash
-pip install pandas, numpy, matplotlib, seaborn ,statsmodels, kagglehub
+pip install pandas numpy matplotlib seaborn statsmodels kagglehub
 ```
 ---
 ## Conclusion
